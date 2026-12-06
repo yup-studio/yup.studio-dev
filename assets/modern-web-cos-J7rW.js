@@ -1,0 +1,1 @@
+import{f as e,n as t}from"./index-Dxl8LaRf.js";var n=e(),r=()=>(0,n.jsx)(t,{topic:`modernWeb`});export{r as component};

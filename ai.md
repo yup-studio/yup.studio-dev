@@ -11,7 +11,7 @@ Canonical website: https://yup.studio/
 
 Moderní weby pro malé firmy. První návrh zdarma, bez zálohy — platíte až po schválení.
 
-## Moderní web. Bez komplikací.
+## Web bez komplikací
 Tvoříme weby pro živnostníky a malé firmy. První návrh zdarma, platíte až po schválení. O provoz se postaráme my.
 
 ## Pro koho to je
