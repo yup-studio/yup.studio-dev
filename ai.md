@@ -51,7 +51,7 @@ v ceně ročního předplatného — První rok zahrnuje tvorbu webu, hosting, H
 
 Modern websites for small businesses. First concept free, no upfront payment — pay after approval.
 
-## Modern websites. Made simple.
+## Websites made simple
 We create websites for sole traders and small businesses. Your first concept is free, you pay only after approval. We take care of hosting and maintenance.
 
 ## Who it is for
